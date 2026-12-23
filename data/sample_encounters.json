@@ -1,0 +1,146 @@
+[
+  {
+    "id": "encounter-001",
+    "exposure": 49722,
+    "signal": 0.544,
+    "urgency": 9
+  },
+  {
+    "id": "encounter-002",
+    "exposure": 83353,
+    "signal": 0.598,
+    "urgency": 4
+  },
+  {
+    "id": "encounter-003",
+    "exposure": 86841,
+    "signal": 0.567,
+    "urgency": 2
+  },
+  {
+    "id": "encounter-004",
+    "exposure": 85251,
+    "signal": 0.68,
+    "urgency": 9
+  },
+  {
+    "id": "encounter-005",
+    "exposure": 41548,
+    "signal": 0.791,
+    "urgency": 3
+  },
+  {
+    "id": "encounter-006",
+    "exposure": 40694,
+    "signal": 0.36,
+    "urgency": 5
+  },
+  {
+    "id": "encounter-007",
+    "exposure": 50592,
+    "signal": 0.464,
+    "urgency": 5
+  },
+  {
+    "id": "encounter-008",
+    "exposure": 41783,
+    "signal": 0.654,
+    "urgency": 8
+  },
+  {
+    "id": "encounter-009",
+    "exposure": 65127,
+    "signal": 0.229,
+    "urgency": 2
+  },
+  {
+    "id": "encounter-010",
+    "exposure": 38347,
+    "signal": 0.661,
+    "urgency": 2
+  },
+  {
+    "id": "encounter-011",
+    "exposure": 29779,
+    "signal": 0.866,
+    "urgency": 5
+  },
+  {
+    "id": "encounter-012",
+    "exposure": 51712,
+    "signal": 0.655,
+    "urgency": 4
+  },
+  {
+    "id": "encounter-013",
+    "exposure": 47165,
+    "signal": 0.276,
+    "urgency": 1
+  },
+  {
+    "id": "encounter-014",
+    "exposure": 51315,
+    "signal": 0.288,
+    "urgency": 8
+  },
+  {
+    "id": "encounter-015",
+    "exposure": 14460,
+    "signal": 0.431,
+    "urgency": 9
+  },
+  {
+    "id": "encounter-016",
+    "exposure": 5710,
+    "signal": 0.65,
+    "urgency": 7
+  },
+  {
+    "id": "encounter-017",
+    "exposure": 20817,
+    "signal": 0.662,
+    "urgency": 8
+  },
+  {
+    "id": "encounter-018",
+    "exposure": 84171,
+    "signal": 0.64,
+    "urgency": 4
+  },
+  {
+    "id": "encounter-019",
+    "exposure": 72996,
+    "signal": 0.24,
+    "urgency": 1
+  },
+  {
+    "id": "encounter-020",
+    "exposure": 60604,
+    "signal": 0.949,
+    "urgency": 3
+  },
+  {
+    "id": "encounter-021",
+    "exposure": 50020,
+    "signal": 0.887,
+    "urgency": 5
+  },
+  {
+    "id": "encounter-022",
+    "exposure": 5892,
+    "signal": 0.795,
+    "urgency": 7
+  },
+  {
+    "id": "encounter-023",
+    "exposure": 32000,
+    "signal": 0.864,
+    "urgency": 3
+  },
+  {
+    "id": "encounter-024",
+    "exposure": 87969,
+    "signal": 0.85,
+    "urgency": 8
+  }
+]
